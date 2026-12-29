@@ -1,5 +1,7 @@
 # Jul-Transcripts
 
+[Download for Windows x64](https://github.com/Jul-Tools/Jul-Transcripts/releases/latest/download/Jul-Transcripts-Windows-x64.zip) · [Interactive examples and setup](https://jul-tools.github.io/Jul-Transcripts/) · [Latest release](https://github.com/Jul-Tools/Jul-Transcripts/releases/latest)
+
 Transcribe audio and video locally on Windows x64 with faster-whisper.
 Choose TXT, SRT or JSON exports from the desktop app or automate batches with the CLI.
 
